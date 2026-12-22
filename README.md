@@ -12,7 +12,7 @@
 
 ## 다운로드 및 첫 실행
 
-1. 이 저장소의 **Releases**에서 최신 **Windows x64 ZIP**을 내려받습니다.
+1. 이 저장소의 **Releases**에서 최신 **LUNA-PEDAL-1.1.zip**을 내려받습니다.
 2. ZIP을 쓰기 권한이 있는 폴더에 **전체 압축 해제**한 뒤 `LUNA PEDAL.exe`를 실행합니다. EXE만 따로 옮기면 시작 화면 이미지나 설정 파일을 찾지 못할 수 있습니다.
 3. 타이틀 화면에서 **마우스 왼쪽 버튼을 클릭하거나 Esc**를 눌러 페달 화면으로 들어갑니다.
 4. 기타를 오디오 인터페이스의 **INST/Hi-Z 입력**에 연결하고, 헤드폰이나 스피커를 인터페이스에 연결합니다.
@@ -53,7 +53,7 @@ LUNA PEDAL은 무료로 사용할 수 있습니다. 이 저장소에서는 **Win
 
 ## Download and Quick Start
 
-1. Go to this repository's **Releases** page and download the latest **Windows x64 ZIP**.
+1. Go to this repository's **Releases** page and download the latest **LUNA-PEDAL-1.1.zip**.
 2. **Extract the entire ZIP** to a folder you can write to, then run `LUNA PEDAL.exe`. If you move only the EXE, the app may not find its startup image or settings file.
 3. On the startup screen, **left-click or press Esc** to open the pedal interface.
 4. Plug your guitar into the **INST/Hi-Z input** on your audio interface, and connect your headphones or speakers to the interface.
